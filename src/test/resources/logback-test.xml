@@ -1,0 +1,20 @@
+<configuration>
+    <!-- configuración de logs -->
+    <appender name="STDOUT" class="ch.qos.logback.core.ConsoleAppender">
+        <encoder>
+            <pattern>%d{HH:mm:ss.SSS} [%thread] %-5level %logger{36} - %msg%n</pattern>
+        </encoder>
+    </appender>
+
+    <!-- configura el nivel de log para Karate -->
+    <logger name="com.intuit.karate" level="DEBUG"/>
+
+    <!-- configura el nivel de log para Thymeleaf-->
+    <logger name="com.intuit.karate" level="DEBUG"/>
+
+    <root level="WARN">
+        <appender-ref ref="STDOUT" />
+    </root>
+
+
+</configuration>
